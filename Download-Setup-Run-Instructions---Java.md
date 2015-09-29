@@ -11,14 +11,15 @@
 * We want to download the repository on our local machine so that we may run the project and/or make changes to the code. Click the "+" sign on the top left corner of GitHub Desktop. Select the "Clone" option. You will see all the repositories currently in your GitHub web account. If you have just created the account in step 1 and followed all the steps, you will see only DataVisualizer-JAVA repository. Select DataVisualizer-JAVA and click the check mark at the bottom. Next you will select a folder to download the repository. GitHub Desktop will download the repository in your specified folder.
 
 ### Step 3: Running/Updating the Project (NetBeans)
-* The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [https://netbeans.org/downloads/](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or Java CLI, but it will be something you will have to explore/figure out on your own. Internet is an excellent resource!
+The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [https://netbeans.org/downloads/](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or Java CLI, but it will be something you will have to explore/figure out on your own. Internet is an excellent resource!
 * Open NetBeans IDE
-+ Choose File > New Project 
-+ Choose Java > Java Project with Existing Sources. Click Next. 
-** Type a project name
-** Click Next to advance to the Existing Sources page of the wizard.
-** In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
-** The "src" folder path will appeaer in the Source Package Folders pane. Click Finish. 
+* Choose File > New Project 
+* Choose Java > Java Project with Existing Sources. Click Next. 
+* Type a project name
+* Click Next to advance to the Existing Sources page of the wizard.
+* In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
+* The "src" folder path will appeaer in the Source Package Folders pane. Click Finish. 
+* Hit F6 or click the green arrow button on the top of the IDE. It will run the project for you. You will see the string "Hello GHC2015!" in the output console and the frame "DS Selector" will appear.
 
 
 
