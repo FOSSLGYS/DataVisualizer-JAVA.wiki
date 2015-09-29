@@ -12,6 +12,8 @@
 
 ### Step 3: Running/Updating the Project (NetBeans)
 The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [https://netbeans.org/downloads/](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or Java CLI, but it will be something you will have to explore/figure out on your own. Internet is an excellent resource!
+
+
 1. Open NetBeans IDE
 2. Choose File > New Project 
 3. Choose Java > Java Project with Existing Sources. Click Next. 
