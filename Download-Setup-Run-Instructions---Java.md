@@ -13,8 +13,8 @@
 ### Step 3: Running/Updating the Project (NetBeans)
 * The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [https://netbeans.org/downloads/](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or Java CLI, but it will be something you will have to explore/figure out on your own. Internet is an excellent resource!
 * Open NetBeans IDE
-** Choose File > New Project 
-** Choose Java > Java Project with Existing Sources. Click Next. 
++ Choose File > New Project 
++ Choose Java > Java Project with Existing Sources. Click Next. 
 ** Type a project name
 ** Click Next to advance to the Existing Sources page of the wizard.
 ** In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
