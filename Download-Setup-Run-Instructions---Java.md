@@ -12,14 +12,17 @@
 
 ### Step 3: Running/Updating the Project (NetBeans)
 The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [https://netbeans.org/downloads/](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or Java CLI, but it will be something you will have to explore/figure out on your own. Internet is an excellent resource!
-* Open NetBeans IDE
-* Choose File > New Project 
-* Choose Java > Java Project with Existing Sources. Click Next. 
-* Type a project name
-* Click Next to advance to the Existing Sources page of the wizard.
-* In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
-* The "src" folder path will appeaer in the Source Package Folders pane. Click Finish. 
-* Hit F6 or click the green arrow button on the top of the IDE. It will run the project for you. You will see the string "Hello GHC2015!" in the output console and the frame "DS Selector" will appear.
+1. Open NetBeans IDE
+2. Choose File > New Project 
+3. Choose Java > Java Project with Existing Sources. Click Next. 
+4. Type a project name
+5. Click Next to advance to the Existing Sources page of the wizard.
+6. In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
+7. The "src" folder path will appeaer in the Source Package Folders pane. Click Finish. 
+8. Hit F6 or click the green arrow button on the top of the IDE. This will run the project for you. You will see the string "Hello GHC2015!" in the output console and the frame "DS Selector" will appear.
+9. Play, update, have fun!
 
+### Step 4: Submitting Changes for the Project/Repository (pull request)
+* Once you are done with your intended updates/changes, 
 
 
