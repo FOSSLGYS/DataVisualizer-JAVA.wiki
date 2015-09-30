@@ -1,4 +1,4 @@
-## Welcome to the DataVisualizer-JAVA wiki!
+## Download/Setup/Run Instructions -- Java
 
 ### Step 1: Getting the repository to your GitHub Web Account (fork)
 * Go to [https://desktop.github.com/](https://desktop.github.com/) and download the GitHub Desktop. GitHub Desktop is currently available for Windows and Mac. Install GitHub Desktop. The rest of this tutorial is written considering you have GitHub Desktop installed on your system. For Linux based systems you may need to setup a CLI based environment. More information can be found here: [https://help.github.com/articles/set-up-git/#platform-linux](https://help.github.com/articles/set-up-git/#platform-linux)
