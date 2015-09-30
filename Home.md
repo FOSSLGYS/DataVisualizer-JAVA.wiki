@@ -29,9 +29,12 @@ The project has been developed using NetBeans 8.0.2 IDE and the instructions in 
 ### Step 4: Submitting Changes for the Project/Repository (pull request)
 * Once you are done with your intended updates/changes, open the GitHub Desktop.
 * You will see your updated files in the "changes" pane with the updates highlighted. At the very top, you should also see "X uncommitted changes" (X being the number of edits you made) next to the "History" tab.
-* If you are happy with your edits, add a summary and description of the changes and click the check mark next to "Commit to master" at the bottom of the screen. This commits the changes to your local repository.
+* If you are happy with your edits, add a summary and description of the changes and click the check mark next to "Commit to master" at the bottom of the screen. This commits the changes to your local repository. The "X uncommitted changes" should no read "No uncommitted changes".
 * Next step is to submit a pull request so that the owners of the remote repository (GHCFOSS) can look at your changes and either, provide feedback, or, add them to the repository.
-* Click "Pull Request" at the top right corner of GitHub Desktop. A pane will slide in that states "from master to GHCFOSS/master"
+* Click "Pull Request" at the top right corner of GitHub Desktop. A pane will slide in that states "from master into GHCFOSS/master". The summary and description fields should already be pre-populated with the same summary and description that you provided for your commit. Click the check mark next to "Send pull request".
+* After the pull request is submitted you will see the message "Pull request created Nice!" and a "view it on GitHub" link. You can click the link to see the pull request in your GitHub Web Account. You should also see the message "Only those with write access to this repository can merge pull requests.", which means that the request is now visible to GHCFOSS and they will be providing feedback soon!
+
+THAT'S ALL FOLKS!
 
 
 
