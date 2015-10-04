@@ -24,7 +24,11 @@ The project has been developed using NetBeans 8.0.2 IDE and the instructions in 
 8. Hit F6 or click the green arrow button on the top of the IDE. This will run the project for you. You will see the string "Hello GHC2015!" in the output console and the frame "DS Selector" will appear.
 9. Play, update, have fun!
 
-### Step 4: Submitting Changes for the Project/Repository (pull request)
+### Step 4: Identifying an Issue to fix
+* You can view the open issues for the repository under [Issues](https://github.com/GHCFOSS/DataVisualizer-JAVA/issues). If there is a particular existing issue that you would like to fix, please leave a comment below it with intent and details of how you intend to fix it. This will reduce duplication of effort.
+* If you would like to propose an enhancement, or report a bug that you would like to work on, feel free to open new issues and we will assign them to you.
+
+### Step 5: Submitting Changes for the Project/Repository (pull request)
 * Once you are done with your intended updates/changes, open the GitHub Desktop.
 * You will see your updated files in the "changes" pane with the updates (adds/deletes) highlighted. At the very top, you should also see "X uncommitted changes" tab (X being the number of edits you made) next to the "History" tab.
 * If you are happy with your edits, provide a summary and description of the changes you have made and click the check mark next to the "Commit to master" link at the bottom of the screen. This commits the changes to your local repository. The "X uncommitted changes" should now read "No uncommitted changes".
