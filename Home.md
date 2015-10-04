@@ -11,7 +11,7 @@
 * Open the GitHub Desktop application. You will be asked for login information at the first usage. Provide the same user name and password as you have used for your GitHub web account. This will connect the GitHub Desktop instance to your GitHub web account.
 * Next, you would want to download the repository on our local machine so that you may run the project and/or make changes to the code. Click the "+" sign on the top left corner of the GitHub Desktop. Select the "Clone" option. You will see all the repositories currently in your GitHub web account. If you have just created the account in step 1 and followed all the steps, you will see only DataVisualizer-JAVA repository. Select DataVisualizer-JAVA and click the check mark at the bottom. Next you will be asked to select a folder for download and GitHub Desktop will download the repository in your specified folder.
 
-### Step 3: Identifying an Issue to fix
+### Step 3: Identifying an Issue to fix (Issue tracker)
 * You can view the open issues for the repository under [Issues](https://github.com/GHCFOSS/DataVisualizer-JAVA/issues). If there is a particular existing issue that you would like to fix, please leave a comment below it with intent and details of how you intend to fix it. This will reduce duplication of effort.
 * If you would like to propose an enhancement, or report a bug that you would like to work on, feel free to open new issues and we will assign them to you.
 
