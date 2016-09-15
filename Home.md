@@ -16,7 +16,7 @@
 * If you would like to propose an enhancement, or report a bug that you would like to work on, feel free to open new issues and we will assign them to you.
 
 ### Step 4: Running/Updating the Project (NetBeans)
-The project has been developed using NetBeans 8.0.2 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [netbeans.org](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or directly using Java CLI, but it will be something you have to explore/figure out on your own. Internet is an excellent resource and we are available for help on the [slack channel](https://fosslgys.slack.com/)!
+The project has been developed using NetBeans 8.1 IDE and the instructions in this section are specific to it. You can download NetBeans for free from [netbeans.org](https://netbeans.org/downloads/). It is possible to update the project using other IDE's or directly using Java CLI, but it will be something you have to explore/figure out on your own. Internet is an excellent resource and we are available for help on the [slack channel](https://fosslgys.slack.com/)!
 
 1. Open NetBeans IDE
 2. Choose File > New Project 
