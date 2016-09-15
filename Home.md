@@ -25,7 +25,7 @@ The project has been developed using NetBeans 8.1 IDE and the instructions in th
 5. Click Next to advance to the Existing Sources page of the wizard.
 6. In the Source Package Folders pane, click Add Folder. Then navigate to folder which you had previously selected in GitHub Desktop to download the repository. Select the "src" folder, click Open. 
 7. The "src" folder path will appear in the Source Package Folders pane. Click Finish. 
-8. Hit F6 or click the green arrow button on the top of the IDE. This will run the project for you. You will see the string "Hello GHC2015!" in the output console and the frame "DS Selector" will appear.
+8. Hit F6 or click the green arrow button on the top of the IDE. This will run the project for you. You will see the string "Hello Tapia 2016 Attendees!" in the output console and the frame "DS Selector" will appear.
 9. Play, update, have fun!
 
 ### Step 5: Submitting Changes for the Project/Repository (pull request)
